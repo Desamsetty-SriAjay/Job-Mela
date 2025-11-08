@@ -1,0 +1,26 @@
+# Maven target folder
+/target
+
+# STS/IDEA
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Backup files
+*.bak
+
+# Local environment variables
+application.properties
+application.yml
+.env
+
+# If using Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
